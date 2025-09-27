@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "es6", //kompilatsiya qilingan js fayllar qaysi versiyada bo'lishi kerakligini ko'rsatadi
+    "module": "commonjs", //modul tizimi
+    "rootDir": "./src/", 
+    "outDir": "./dist", //js fayllar kompilatsiyada keyin shu yerda saqlanadi
+    "strict": true, //qattiq tekshiruv rejimi
+    "experimentalDecorators": true, //dekoratorlarni yoqish
+    "emitDecoratorMetadata": true, //dekoratorlar uchun metadata chiqarish
+    "esModuleInterop": true //ES modullar bilan CommonJS modullar o'rtasida moslikni ta'minlash
+  },
+  "include": ["src"],
+  "exclude": [
+    "node_modules"
+  ]
+}

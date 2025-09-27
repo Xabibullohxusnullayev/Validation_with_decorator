@@ -1,0 +1,27 @@
+!Mavzu: Typescriptda decoratorlar bo'yicha loyiha
+=> target(maqsad): decorator asosi, qanday yozilishi, qayerda ishlatilishini, qanday qilib real loyihalarda yordam berishi 
+haqida batafsil ko'rib o'rganib chiqamiz.
+
+#1. papka qo'shish
+mkdir my-ts-project 
+cd my-ts-project
+
+#2. ishga tushurish
+npm init -y
+
+#3. ts-node ni yuklash
+npm install typescript ts-node @types/node --save-dev
+
+#4.ishga tushurish
+npx ts-node index.ts
+
+-> variantlar:
+npx tsc
+node index.js
+npm run start
+
+#5. folder structure( o'zimizga moslashtirdik)
+
+#G'oya - user class bor. Unda foydalanuvchi ismi va paroli saqlanadi
+1) @MinLength - string uzunligini tekshiradigan decorator
+2)@log - method chaqirilganda log chiqadigan funksiya
